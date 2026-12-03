@@ -1,0 +1,55 @@
+# Search engines may index this site so people can find it.
+# Automated scraping, text and data mining, and use of this site's content
+# for training or feeding artificial intelligence models are prohibited.
+
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Google-CloudVertexBot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: YouBot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: Omgilibot
+User-agent: omgili
+User-agent: Timpibot
+User-agent: Webzio-Extended
+User-agent: PanguBot
+User-agent: Kangaroo Bot
+User-agent: iaskspider
+User-agent: ICC-Crawler
+User-agent: img2dataset
+User-agent: Scrapy
+User-agent: TurnitinBot
+User-agent: Brightbot
+User-agent: VelenPublicWebCrawler
+User-agent: QualifiedBot
+User-agent: SemrushBot
+User-agent: AhrefsBot
+User-agent: MJ12bot
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: *
+Allow: /
