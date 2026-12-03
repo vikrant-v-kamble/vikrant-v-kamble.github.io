@@ -31,15 +31,15 @@
   .intro{ display:flex; align-items:flex-start; gap:1.5rem; }   /* photo spans Welcome..contact line (sized by script) */
   .intro-text{ flex:1; } .intro-text p:last-child{ margin-bottom:0; }
   .intro .photo{ flex:0 0 auto; width:195px; max-width:38%; text-align:center; }
-  .intro .photo img{ display:block; width:100%; }
+  .intro .photo img{ display:block; width:190px; max-width:100%; margin:0 auto; }   /* photo 190px wide */
   .intro .photo p{ margin:.4rem 0 0; font-size:1rem; }
-  .intro .photo p.interests{ margin-top:1rem; text-align:left; line-height:1.4; }
+  .intro .photo p.interests{ margin-top:1rem; text-align:left; line-height:1.4; white-space:nowrap; }   /* each interest on one line */
   /* Phones: name + menu, then the photo, then Welcome and the rest */
   @media (max-width:871px){   /* narrower than the full page: photo moves up above the text, same size */
     .intro{ flex-direction:column; align-items:stretch; gap:0; }
     .intro-text{ display:contents; }
     .intro header{ order:1; }
-    .intro .photo{ order:2; align-self:center; width:var(--photo-w, 190px); max-width:80%; margin:1rem 0 .4rem; }
+    .intro .photo{ order:2; align-self:center; width:var(--photo-w, 215px); max-width:80%; margin:1rem 0 .4rem; }
     .intro-text > p{ order:3; }
   }
   .jump{ font-size:1rem; letter-spacing:.04em; }
@@ -59,7 +59,7 @@
   <p><a href="mailto:vvkamble@udel.edu">vvkamble@udel.edu</a> &middot; <a href="https://www.dropbox.com/scl/fi/9v37h8k81dgnn651czhvv/CV_Vikrant_V_Kamble.pdf?rlkey=7uexiqrzcibpcqv6jo4r01hus&dl=0" target="_blank" rel="noopener">CV</a></p>
   <p class="jump"><a href="#research">Research</a> &middot; <a href="#teaching">Teaching</a> &middot; <a href="#education">Education</a> &middot; <a href="#resources">Resources</a></p>
 </header>
-<p>Welcome!<br><br>I am a Postdoctoral Fellow at the <a href="https://www.chdi.org/about-us/our-team/staff/full-staff/vikrant-kamble" target="_blank" rel="noopener">Child Health and Development Institute (CHDI)</a>, where I study the mental and behavioral health of children and youth.<br><br>I received my PhD in Economics from the University of Delaware in Summer 2026. I use causal inference methods to study how public policies shape health, especially mental and behavioral health, and labor market outcomes. My recent work-in-progress covers health insurance coverage, child protective services, the mental health workforce, drug and gambling policy, and protections for pregnant workers.<br><br>My prior roles include data analysis at the World Bank, and teaching as an instructor of record and research assistance at the University of Delaware.<br><br>Please feel free to contact me at: <a href="mailto:vvkamble@udel.edu">vvkamble@udel.edu</a></p>
+<p>Welcome!<br><br>I am a Postdoctoral Fellow at the <a href="https://www.chdi.org/about-us/our-team/staff/full-staff/vikrant-kamble" target="_blank" rel="noopener">Child Health and Development Institute (CHDI)</a>, where I study the mental and behavioral health of children and youth.<br><br>I received my PhD in Economics from the University of Delaware in Summer 2026. I use causal inference methods to study how public policies shape health, especially mental and behavioral health, and labor market outcomes. My recent work-in-progress covers health insurance coverage, child protective services, the mental health workforce, drug and gambling policy, and protections for pregnant workers.<br><br>My prior roles include data analyst at the World Bank, and instructor of record and research assistant at the University of Delaware.<br><br>Please feel free to contact me at: <a href="mailto:vvkamble@udel.edu">vvkamble@udel.edu</a></p>
 </div>
 <div class="photo">
   <img src="vikrant_picture.png" alt="Photo of Vikrant V. Kamble">
@@ -173,7 +173,7 @@
       const ps = intro.querySelectorAll('.intro-text > p');
       const top = ps[0].getBoundingClientRect().top;                    // photo starts at the "Welcome!" line
       photo.style.marginTop = (top - intro.getBoundingClientRect().top) + 'px';
-      photo.style.width = '190px'; photo.style.maxWidth = 'none';       // fixed size (does not grow with the text)
+      photo.style.width = '215px'; photo.style.maxWidth = 'none';       // fixed column; photo itself 190px
       document.documentElement.style.setProperty('--photo-w', photo.style.width);   // same size when stacked
     };
     if (img.complete) fit(); else img.addEventListener('load', fit);
