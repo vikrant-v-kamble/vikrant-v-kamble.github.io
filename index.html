@@ -48,17 +48,25 @@
   header p{ margin:.2rem 0; }
   small a{ color:var(--person); }   /* people's names in maroon */
   small a[href*="JMP_Kamble"]{ color:var(--link); }
+  .banner{ background:linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 55%, rgba(0,0,0,.12) 100%), url(campus_strip.jpg) center 62%/cover no-repeat;
+           border-radius:6px; padding:1.1rem 1.3rem 1rem; margin-bottom:1.4rem; color:#fff; }   /* name + menu on the campus picture */
+  .banner, .banner-bottom{ min-height:8.25rem; box-sizing:border-box; }   /* top and bottom strips: same height */
+  .banner-bottom{ margin:2.5rem 0 0; display:flex; align-items:flex-end; }   /* bottom strip: same picture and shading, text at its foot */
+  .banner-bottom p{ margin:0; } .banner small{ color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6); }
+  .banner h1{ color:#fff; text-shadow:0 1px 3px rgba(0,0,0,.5); }
+  .banner a{ color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6); }
+  .banner p{ color:#fff; }
 </style>
 </head>
 <body>
 <button class="theme-btn" id="themeBtn" type="button">Dark mode</button>
-<div class="intro">
-<div class="intro-text">
-<header>
+<header class="banner">
   <h1>Vikrant V. Kamble</h1>
   <p><a href="mailto:vvkamble@udel.edu">vvkamble@udel.edu</a> &middot; <a href="https://www.dropbox.com/scl/fi/9v37h8k81dgnn651czhvv/CV_Vikrant_V_Kamble.pdf?rlkey=7uexiqrzcibpcqv6jo4r01hus&dl=0" target="_blank" rel="noopener">CV</a></p>
   <p class="jump"><a href="#research">Research</a> &middot; <a href="#teaching">Teaching</a> &middot; <a href="#education">Education</a> &middot; <a href="#resources">Resources</a></p>
 </header>
+<div class="intro">
+<div class="intro-text">
 <p>Welcome!<br><br>I am a Postdoctoral Fellow at the <a href="https://www.chdi.org/about-us/our-team/staff/full-staff/vikrant-kamble" target="_blank" rel="noopener">Child Health and Development Institute (CHDI)</a>, where I study the mental and behavioral health of children and youth.<br><br>I received my PhD in Economics from the University of Delaware in Summer 2026. I use causal inference methods to study how public policies shape health, especially mental and behavioral health, and labor market outcomes. My recent work-in-progress covers health insurance coverage, child protective services, the mental health workforce, drug policy, and protections for pregnant workers.<br><br>My prior roles include data analyst at the World Bank, and instructor of record and research assistant at the University of Delaware.<br><br>Please feel free to contact me at: <a href="mailto:vvkamble@udel.edu">vvkamble@udel.edu</a></p>
 </div>
 <div class="photo">
@@ -149,7 +157,9 @@
 <li><a href="https://moshialam.github.io/morepages/resourcesforugstudents.html" target="_blank" rel="noopener">Coding resources: Moshi Alam</a> <small>&ndash; Programming and coding resources for undergraduate students.</small></li>
 </ul>
 
-<p class="updated"><small>Last updated: Fall 2026</small></p>
+<footer class="banner banner-bottom">
+  <p><small>Last updated: Fall 2026</small></p>
+</footer>
 <script>
   const root = document.documentElement, btn = document.getElementById('themeBtn');
   try { if (localStorage.getItem('theme') === 'dark') root.dataset.theme = 'dark'; } catch (e) {}
