@@ -12,7 +12,7 @@
 <link rel="manifest" href="favicon_io/site.webmanifest">
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
 <style>
-  :root{ --bg:#EEF2F7; --text:#111; --muted:#333; --faint:#555; --line:#ddd; --link:#1F4E99; --person:#800000; }
+  :root{ --bg:#F5F7FA; --text:#111; --muted:#333; --faint:#555; --line:#ddd; --link:#1F4E99; --person:#800000; }
   :root[data-theme="dark"]{ --bg:#14171c; --text:#e6e8eb; --muted:#a9b0ba; --faint:#8a929c; --line:#333a44; --link:#8DB4F0; --person:#E39A9A; color-scheme:dark; }
   body{ max-width:840px; margin:40px auto; padding:0 16px; font:400 17.5px/1.35 'Inter', Arial, sans-serif; letter-spacing:-0.011em; color:var(--text); background:var(--bg); }
   a{ color:var(--link); text-decoration:none; } a:hover{ text-decoration:underline; }
@@ -48,10 +48,10 @@
   header p{ margin:.2rem 0; }
   small a{ color:var(--person); }   /* people's names in maroon */
   small a[href*="JMP_Kamble"]{ color:var(--link); }
-  .banner{ background:linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 55%, rgba(0,0,0,.12) 100%), url(campus_strip.jpg) center 62%/cover no-repeat;
+  .banner{ background:linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 55%, rgba(0,0,0,.12) 100%), url(campus_strip_half.jpg) center 62%/cover no-repeat;
            border-radius:6px; padding:1.1rem 1.3rem 1rem; margin-bottom:1.4rem; color:#fff; }   /* name + menu on the campus picture */
   .banner, .banner-bottom{ min-height:8.25rem; box-sizing:border-box; }   /* strip height */
-  .banner-bottom{ margin:2.5rem 0 0; display:flex; align-items:flex-end; min-height:5.5rem; }   /* bottom strip: same picture and shading, thinner than the top */
+  .banner-bottom{ margin:2.5rem 0 0; display:flex; align-items:flex-end; min-height:3.5rem; padding-top:.6rem; padding-bottom:.6rem; background-image:linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 55%, rgba(0,0,0,.12) 100%), url(campus_strip.jpg); }   /* bottom strip: same picture and shading, thinner than the top */
   .banner-bottom p{ margin:0; } .banner small{ color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6); }
   .banner h1{ color:#fff; text-shadow:0 1px 3px rgba(0,0,0,.5); }
   .banner a{ color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6); }
